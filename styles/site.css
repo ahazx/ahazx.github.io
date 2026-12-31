@@ -2538,6 +2538,41 @@ pre .javascript .function {
     margin: 18px 0;
   }
 }
+.hl-red {
+  color: #c0392b;
+  font-weight: 600;
+}
+.hl-mute {
+  color: #7a7a7a;
+}
+mark.hl-blue {
+  background: #b3d4ff;
+  color: #10305a;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+mark.hl-yellow {
+  background: #ffe58f;
+  color: #1a1a1a;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+@media (prefers-color-scheme: dark) {
+  .hl-red {
+    color: #ff7b72;
+  }
+  .hl-mute {
+    color: #9aa0a6;
+  }
+  mark.hl-blue {
+    background: #2c5c9e;
+    color: #eaf3ff;
+  }
+  mark.hl-yellow {
+    background: #b58900;
+    color: #fff;
+  }
+}
 .content a.toc-link:before,
 .content a.toc-link:after {
   content: none;
